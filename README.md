@@ -3,7 +3,7 @@ NOTE: `CS3AM_MushroomIdentificationUsingAI.ipynb` was created using **Google Col
 # Mushroom Identification with AI
 
 ## Overview
-A **machine learning project** for predicting whether mushrooms are **edible or poisonous** using the **UCI Mushroom Dataset**. The project emphasises **feature engineering and model evaluation**, showing how careful treatment of categorical data can significantly impact performance.  
+A **machine learning project** for predicting whether mushrooms are **edible or poisonous** using the **UCI Mushroom Dataset**, tackling a classic binary classification problem. The project emphasises **feature engineering and model evaluation**, showing how careful treatment of categorical data can significantly impact performance.  
 
 ## Key Features
 - **Custom one-hot encoding** of all categorical traits (cap shape, colour, odour, gill properties, spore prints, etc.), rather than relying on automated methods.  
@@ -38,9 +38,10 @@ Each entry is labelled as **edible or poisonous**, making it a binary classifica
 
 ## Usage
 1. Clone or download the repository.  
-2. Open the Jupyter Notebook.  
-3. Run cells step by step to preprocess the data, train models, and view results.  
-4. Experiment with parameters (e.g. K in KNN, tree depth) to see performance changes.  
+2. Open the Jupyter Notebook (.ipynb file) in Google Colab (https://colab.research.google.com/).
+3. In the left side pane, upload `mushrooms.csv` into the runtime.
+4. Once it's fully uploaded (blue icon indicates progress), run cells step by step to preprocess the data, train models, and view results.  
+5. Experiment with parameters (e.g. K in KNN, tree depth) to see performance changes.  
 
 ## Results
 - **Decision Trees** achieved the strongest performance, reflecting their ability to handle categorical, non-linear data.  
